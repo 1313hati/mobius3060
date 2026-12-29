@@ -1,0 +1,47 @@
+{
+ "baseline_s": [
+  2.0714783668518066,
+  2.073164463043213,
+  2.075986862182617
+ ],
+ "compiled_first_s": 8.965919733047485,
+ "compiled_s": [
+  1.7378950119018555,
+  1.7384531497955322,
+  1.738755702972412
+ ],
+ "baseline_median": 2.073164463043213,
+ "compiled_median": 1.7384531497955322,
+ "matches": true,
+ "output": {
+  "team": {
+   "type": "choice",
+   "choice": "returns",
+   "confidence": 0.997199618618267,
+   "probabilities": {
+    "returns": 0.9985998093091335,
+    "billing": 0.0014001906908665668
+   }
+  },
+  "upset": {
+   "type": "noul",
+   "noul": 0.9107332229861196
+  }
+ },
+ "baseline": {
+  "team": {
+   "type": "choice",
+   "choice": "returns",
+   "confidence": 0.997199618618267,
+   "probabilities": {
+    "returns": 0.9985998093091335,
+    "billing": 0.0014001906908665668
+   }
+  },
+  "upset": {
+   "type": "noul",
+   "noul": 0.9107332229861196
+  }
+ },
+ "peak_alloc_gib": 7.13
+}

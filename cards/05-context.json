@@ -1,0 +1,31 @@
+{
+ "kind": "photo",
+ "no": "05",
+ "topic": "context lengths",
+ "hardware": "RTX 3060 12 GB",
+ "photo": "photos/context_ladder.jpg",
+ "veil": "left",
+ "scheme": "light",
+ "accent": "#FF5A1F",
+ "title": "32K fits. [64K does not.]",
+ "lede": "Chunked GQA attention and expandable segments moved the 12 GB card from a 16K wall to a 32K pass, 5/5 facts at every length. 64K asks for another 1 GB projection.",
+ "meta": [
+  [
+   "2K",
+   "4.33 s \u00b7 459 tok/s"
+  ],
+  [
+   "8K",
+   "9.97 s \u00b7 797 tok/s"
+  ],
+  [
+   "16K",
+   "19.97 s \u00b7 796 tok/s"
+  ],
+  [
+   "32K",
+   "42.05 s \u00b7 756 tok/s \u00b7 10.4 GiB"
+  ]
+ ],
+ "foot": "one state, five questions"
+}

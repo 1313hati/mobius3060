@@ -1,0 +1,73 @@
+{
+ "configs": [
+  {
+   "config": "textonly_core",
+   "load_s": 4.91,
+   "first_decide_s": 2.55,
+   "alloc_gib": 5.56,
+   "reserved_gib": 6.66,
+   "free_gib": 4.37,
+   "extensions": [],
+   "eyes": false
+  },
+  {
+   "config": "textonly_4ext",
+   "load_s": 2.39,
+   "first_decide_s": 2.08,
+   "alloc_gib": 6.09,
+   "reserved_gib": 7.27,
+   "free_gib": 3.76,
+   "extensions": [
+    "verify",
+    "extract",
+    "span",
+    "relation"
+   ],
+   "eyes": false
+  },
+  {
+   "config": "textonly_6ext",
+   "load_s": 2.54,
+   "first_decide_s": 2.07,
+   "alloc_gib": 6.44,
+   "reserved_gib": 7.6,
+   "free_gib": 3.42,
+   "extensions": [
+    "box",
+    "extract",
+    "relation",
+    "span",
+    "track",
+    "verify"
+   ],
+   "eyes": false
+  },
+  {
+   "config": "full_core",
+   "load_s": 2.56,
+   "first_decide_s": 2.08,
+   "alloc_gib": 6.42,
+   "reserved_gib": 7.35,
+   "free_gib": 3.68,
+   "extensions": [],
+   "eyes": true
+  },
+  {
+   "config": "full_all6",
+   "load_s": 3.05,
+   "first_decide_s": 2.08,
+   "alloc_gib": 7.3,
+   "reserved_gib": 8.48,
+   "free_gib": 2.55,
+   "extensions": [
+    "box",
+    "extract",
+    "relation",
+    "span",
+    "track",
+    "verify"
+   ],
+   "eyes": true
+  }
+ ]
+}

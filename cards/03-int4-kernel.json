@@ -1,0 +1,31 @@
+{
+ "kind": "photo",
+ "no": "03",
+ "topic": "triton int4 kernel",
+ "hardware": "RTX 3060 12 GB",
+ "photo": "photos/int4_kernel.jpg",
+ "veil": "left",
+ "scheme": "light",
+ "accent": "#FF5A1F",
+ "title": "Fused INT4, [no BF16 copy.]",
+ "lede": "Stock Int4.product unpacks every projection to BF16 on every call. A Triton kernel reads nibbles and scales, multiplies in one pass: 25.2 vs 13.7 TFLOPS.",
+ "meta": [
+  [
+   "Stock, 1 question",
+   "2.07 s"
+  ],
+  [
+   "Triton, 1 question",
+   "1.47\u20131.58 s"
+  ],
+  [
+   "Toy GEMM",
+   "25.2 vs 13.7 TFLOPS"
+  ],
+  [
+   "Max prob delta",
+   "0.001"
+  ]
+ ],
+ "foot": "128\u00d7128\u00d764 tile \u00b7 8 warps"
+}

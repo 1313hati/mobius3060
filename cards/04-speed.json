@@ -1,0 +1,30 @@
+{
+ "kind": "photo",
+ "no": "04",
+ "topic": "speed ladder",
+ "hardware": "RTX 3060 12 GB",
+ "photo": "photos/speed.jpg",
+ "veil": "left",
+ "scheme": "dark",
+ "accent": "#FF5A1F",
+ "title": "Speed ladder: [what worked.]",
+ "lede": "torch.compile on the dequant linear cut 2.07 to 1.74 s. The fused Triton kernel reached 1.47 s. Compiling attend/delta_rule saved 5% steady but cost 11 s cold on varied prompts.",
+ "meta": [
+  [
+   "Stock INT4",
+   "2.07 s"
+  ],
+  [
+   "torch.compile linear",
+   "1.74 s \u00b7 \u221216%"
+  ],
+  [
+   "Triton fused",
+   "1.47 s \u00b7 \u221229%"
+  ],
+  [
+   "36-question battery",
+   "25.4 \u2192 8.9 s \u00b7 2.84\u00d7"
+  ]
+ ]
+}

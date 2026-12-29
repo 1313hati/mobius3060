@@ -1,0 +1,30 @@
+{
+ "kind": "photo",
+ "no": "07",
+ "topic": "what fits on the card",
+ "hardware": "RTX 3060 12 GB",
+ "photo": "photos/extensions.jpg",
+ "veil": "left",
+ "scheme": "light",
+ "accent": "#FF5A1F",
+ "title": "What fits [on the card.]",
+ "lede": "Text-only core INT4 is 5.56 GiB; four text extensions 6.09 GiB; all six 6.44 GiB; adding the vision encoder makes 7.30 GiB. Strip what the run does not use.",
+ "meta": [
+  [
+   "Text-only core",
+   "5.56 GiB \u00b7 4.37 free"
+  ],
+  [
+   "+ 4 text extensions",
+   "6.09 GiB"
+  ],
+  [
+   "All six extensions",
+   "6.44 GiB"
+  ],
+  [
+   "Full + vision",
+   "7.30 GiB"
+  ]
+ ]
+}

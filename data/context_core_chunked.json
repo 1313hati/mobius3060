@@ -1,0 +1,131 @@
+{
+ "model": "/mnt/ssd/llmlab/models/mobius-1-flash-int4-textonly",
+ "load_s": 15.8,
+ "runs": [
+  {
+   "target_tokens": 2000,
+   "state_tokens": 1988,
+   "wall_s": 4.33,
+   "tok_per_s": 459.2,
+   "accuracy": 1.0,
+   "facts_ok": {
+    "code": true,
+    "owner": true,
+    "maintenance": true,
+    "retention": true,
+    "wrong_code": true
+   },
+   "raw": {
+    "code": "ORBIT-7731",
+    "owner": 0.9991570775080348,
+    "maintenance": 0.9973167555983128,
+    "retention": 0.9996617963370896,
+    "wrong_code": 0.0009566400351640744
+   },
+   "usage": {
+    "input_tokens": 2417,
+    "output_tokens": 0
+   },
+   "peak_alloc_gib": 6.6,
+   "peak_reserved_gib": 6.68,
+   "free_after_gib": 4.34
+  },
+  {
+   "target_tokens": 8000,
+   "state_tokens": 7953,
+   "wall_s": 9.97,
+   "tok_per_s": 797.3,
+   "accuracy": 1.0,
+   "facts_ok": {
+    "code": true,
+    "owner": true,
+    "maintenance": true,
+    "retention": true,
+    "wrong_code": true
+   },
+   "raw": {
+    "code": "ORBIT-7731",
+    "owner": 0.9979848895428702,
+    "maintenance": 0.9973837677554269,
+    "retention": 0.9994732070078252,
+    "wrong_code": 0.0010647429885862476
+   },
+   "usage": {
+    "input_tokens": 8382,
+    "output_tokens": 0
+   },
+   "peak_alloc_gib": 7.79,
+   "peak_reserved_gib": 7.93,
+   "free_after_gib": 3.09
+  },
+  {
+   "target_tokens": 16000,
+   "state_tokens": 15904,
+   "wall_s": 19.97,
+   "tok_per_s": 796.4,
+   "accuracy": 1.0,
+   "facts_ok": {
+    "code": true,
+    "owner": true,
+    "maintenance": true,
+    "retention": true,
+    "wrong_code": true
+   },
+   "raw": {
+    "code": "ORBIT-7731",
+    "owner": 0.9982775084012258,
+    "maintenance": 0.9969846591695866,
+    "retention": 0.9989412654186614,
+    "wrong_code": 0.0018655998102792555
+   },
+   "usage": {
+    "input_tokens": 16333,
+    "output_tokens": 0
+   },
+   "peak_alloc_gib": 8.57,
+   "peak_reserved_gib": 8.77,
+   "free_after_gib": 2.25
+  },
+  {
+   "target_tokens": 32000,
+   "state_tokens": 31807,
+   "wall_s": 42.05,
+   "tok_per_s": 756.4,
+   "accuracy": 1.0,
+   "facts_ok": {
+    "code": true,
+    "owner": true,
+    "maintenance": true,
+    "retention": true,
+    "wrong_code": true
+   },
+   "raw": {
+    "code": "ORBIT-7731",
+    "owner": 0.9944985598920624,
+    "maintenance": 0.9888857522672301,
+    "retention": 0.9973807449550286,
+    "wrong_code": 0.0033709276237187443
+   },
+   "usage": {
+    "input_tokens": 32236,
+    "output_tokens": 0
+   },
+   "peak_alloc_gib": 10.4,
+   "peak_reserved_gib": 10.94,
+   "free_after_gib": 0.51
+  },
+  {
+   "target_tokens": 64000,
+   "state_tokens": 63614,
+   "error": "OutOfMemoryError('CUDA out of memory. Tried to allocate 1000.00 MiB. GPU 0 has a total capacity of 11.63 GiB of which 847.31 MiB is free. Process 1213330 has 52.46 MiB memory in use. Including non-PyTorch memory, this process has 10.33 GiB memory in use. Of the allocated memory 10.03 GiB is allocated by PyTorch, and 164.19 MiB is reserved by PyTorch but unallocated. expandable_segments is enabled. If instead the process is running out of virtual address space (VSZ), expandable segments may be ov",
+   "wall_s": 1.06
+  }
+ ],
+ "ceiling": {
+  "state_tokens": 65105,
+  "result": "rejected",
+  "error": "OutOfMemoryError('CUDA out of memory. Tried to allocate 1020.00 MiB. GPU 0 has a total capacity of 11.63 GiB of which 665.31 MiB is free. Process 1213330 has 52.46 MiB memory in use. Including non-PyTorch memory, this process has 10.51 GiB memory in use. Of the allocated memory 10.17 GiB is allocate"
+ },
+ "peak_alloc_gib": 10.17,
+ "peak_reserved_gib": 10.47
+}

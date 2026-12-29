@@ -1,0 +1,58 @@
+{
+ "model": "/mnt/ssd/llmlab/models/mobius-1-flash-int4-textonly",
+ "memory": {
+  "load_s": 24.76,
+  "alloc_gib": 5.56,
+  "reserved_gib": 5.56,
+  "free_gib": 5.48
+ },
+ "runs": [
+  {
+   "questions": 1,
+   "median_s": 1.467,
+   "min_s": 1.467,
+   "max_s": 1.468,
+   "q_per_s": 0.68,
+   "input_tokens": 1275,
+   "answers": 1
+  },
+  {
+   "questions": 8,
+   "median_s": 2.001,
+   "min_s": 2.001,
+   "max_s": 2.002,
+   "q_per_s": 4.0,
+   "input_tokens": 1762,
+   "answers": 8
+  },
+  {
+   "questions": 64,
+   "median_s": 5.995,
+   "min_s": 5.994,
+   "max_s": 6.019,
+   "q_per_s": 10.68,
+   "input_tokens": 5827,
+   "answers": 64
+  },
+  {
+   "questions": 128,
+   "median_s": 8.046,
+   "min_s": 8.046,
+   "max_s": 8.047,
+   "q_per_s": 15.91,
+   "input_tokens": 8341,
+   "answers": 128
+  },
+  {
+   "questions": 256,
+   "median_s": 15.129,
+   "min_s": 15.109,
+   "max_s": 15.264,
+   "q_per_s": 16.92,
+   "input_tokens": 15593,
+   "answers": 256
+  }
+ ],
+ "peak_alloc_gib": 8.14,
+ "peak_reserved_gib": 9.87
+}

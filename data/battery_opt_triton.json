@@ -1,0 +1,924 @@
+{
+ "model": "/mnt/ssd/llmlab/models/mobius-1-flash-int4-textonly",
+ "mode": "opt",
+ "load_s": 19.47,
+ "battery_s": 8.93,
+ "summary": {
+  "all": {
+   "n": 36,
+   "correct": 33,
+   "accuracy": 0.9167,
+   "mean_conf_correct": 0.9734,
+   "mean_conf_wrong": 0.9993
+  },
+  "by_group": {
+   "code": {
+    "n": 19,
+    "correct": 17,
+    "accuracy": 0.8947,
+    "mean_conf_correct": 0.9714,
+    "mean_conf_wrong": 1.0
+   },
+   "agentic": {
+    "n": 17,
+    "correct": 16,
+    "accuracy": 0.9412,
+    "mean_conf_correct": 0.9755,
+    "mean_conf_wrong": 0.9978
+   }
+  },
+  "by_type": {
+   "choice": {
+    "n": 10,
+    "correct": 10,
+    "accuracy": 1.0,
+    "mean_conf_correct": 0.9531,
+    "mean_conf_wrong": null
+   },
+   "extract": {
+    "n": 7,
+    "correct": 4,
+    "accuracy": 0.5714,
+    "mean_conf_correct": 1.0,
+    "mean_conf_wrong": 0.9993
+   },
+   "noul": {
+    "n": 14,
+    "correct": 14,
+    "accuracy": 1.0,
+    "mean_conf_correct": 0.9876,
+    "mean_conf_wrong": null
+   },
+   "score": {
+    "n": 1,
+    "correct": 1,
+    "accuracy": 1.0,
+    "mean_conf_correct": 0.7897,
+    "mean_conf_wrong": null
+   },
+   "verify": {
+    "n": 4,
+    "correct": 4,
+    "accuracy": 1.0,
+    "mean_conf_correct": 0.9937,
+    "mean_conf_wrong": null
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "code_bug_review",
+   "group": "code",
+   "q": "has_bug",
+   "type": "noul",
+   "expected": false,
+   "got": 0.0326,
+   "correct": true,
+   "confidence": 0.9674,
+   "scenario_s": 2.16,
+   "usage": {
+    "input_tokens": 439,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.03263412049595255
+   }
+  },
+  {
+   "id": "code_bug_review",
+   "group": "code",
+   "q": "handles_last",
+   "type": "noul",
+   "expected": false,
+   "got": 0.006,
+   "correct": true,
+   "confidence": 0.994,
+   "scenario_s": 2.16,
+   "usage": {
+    "input_tokens": 439,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.005969583698295687
+   }
+  },
+  {
+   "id": "code_bug_review",
+   "group": "code",
+   "q": "order_stable",
+   "type": "noul",
+   "expected": true,
+   "got": 0.9942,
+   "correct": true,
+   "confidence": 0.9942,
+   "scenario_s": 2.16,
+   "usage": {
+    "input_tokens": 439,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.9942039663138027
+   }
+  },
+  {
+   "id": "code_bug_review",
+   "group": "code",
+   "q": "mutates_input",
+   "type": "noul",
+   "expected": false,
+   "got": 0.0016,
+   "correct": true,
+   "confidence": 0.9984,
+   "scenario_s": 2.16,
+   "usage": {
+    "input_tokens": 439,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.0015719697145596362
+   }
+  },
+  {
+   "id": "code_bug_review",
+   "group": "code",
+   "q": "bug_kind",
+   "type": "choice",
+   "expected": "loop_bound",
+   "got": "loop_bound",
+   "correct": true,
+   "confidence": 0.9885,
+   "scenario_s": 2.16,
+   "usage": {
+    "input_tokens": 439,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "choice",
+    "choice": "loop_bound",
+    "confidence": 0.9884552046751708,
+    "probabilities": {
+     "loop_bound": 0.9923034697834473,
+     "set_lookup": 0.003479901768558998,
+     "sort": 0.004216628447993775
+    }
+   }
+  },
+  {
+   "id": "code_localize",
+   "group": "code",
+   "q": "faulty",
+   "type": "choice",
+   "expected": "first_duplicate",
+   "got": "first_duplicate",
+   "correct": true,
+   "confidence": 0.9714,
+   "scenario_s": 0.46,
+   "usage": {
+    "input_tokens": 324,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "choice",
+    "choice": "first_duplicate",
+    "confidence": 0.9713868956359879,
+    "probabilities": {
+     "first_duplicate": 0.985693447817994,
+     "merge_sorted": 0.014306552182006136
+    }
+   }
+  },
+  {
+   "id": "code_localize",
+   "group": "code",
+   "q": "bug_text",
+   "type": "choice",
+   "expected": "returns_first_repeat",
+   "got": "returns_first_repeat",
+   "correct": true,
+   "confidence": 0.8611,
+   "scenario_s": 0.46,
+   "usage": {
+    "input_tokens": 324,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "choice",
+    "choice": "returns_first_repeat",
+    "confidence": 0.861097843021256,
+    "probabilities": {
+     "returns_first_repeat": 0.9073985620141708,
+     "wrong_argument": 0.04814507264413653,
+     "sorting": 0.044456365341692776
+    }
+   }
+  },
+  {
+   "id": "code_patch",
+   "group": "code",
+   "q": "best_patch",
+   "type": "choice",
+   "expected": "A",
+   "got": "A",
+   "correct": true,
+   "confidence": 0.9944,
+   "scenario_s": 0.45,
+   "usage": {
+    "input_tokens": 270,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "choice",
+    "choice": "A",
+    "confidence": 0.9943757647589893,
+    "probabilities": {
+     "A": 0.9962505098393262,
+     "B": 0.001556879894842327,
+     "C": 0.0021926102658314534
+    }
+   }
+  },
+  {
+   "id": "code_patch",
+   "group": "code",
+   "q": "patch_c_odd",
+   "type": "noul",
+   "expected": true,
+   "got": 0.9934,
+   "correct": true,
+   "confidence": 0.9934,
+   "scenario_s": 0.45,
+   "usage": {
+    "input_tokens": 270,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.9933663308400958
+   }
+  },
+  {
+   "id": "code_api",
+   "group": "code",
+   "q": "library",
+   "type": "choice",
+   "expected": "ijson.items",
+   "got": "ijson.items",
+   "correct": true,
+   "confidence": 0.9898,
+   "scenario_s": 0.45,
+   "usage": {
+    "input_tokens": 297,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "choice",
+    "choice": "ijson.items",
+    "confidence": 0.9897558640876748,
+    "probabilities": {
+     "ijson.items": 0.9923168980657561,
+     "json.load": 0.002883018270123876,
+     "pandas.read_json": 0.0027328215594879554,
+     "pickle.load": 0.002067262104632136
+    }
+   }
+  },
+  {
+   "id": "code_api",
+   "group": "code",
+   "q": "json_load_memory",
+   "type": "score",
+   "expected": 2,
+   "got": 1.807,
+   "correct": true,
+   "confidence": 0.7897,
+   "scenario_s": 0.45,
+   "usage": {
+    "input_tokens": 297,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "score",
+    "score": 1.8066820772734966,
+    "confidence": 0.7896937536797073,
+    "legend": {
+     "0": "a few megabytes only",
+     "1": "one line at a time",
+     "2": "the whole 12 GB file",
+     "3": "network bandwidth"
+    },
+    "probabilities": {
+     "0": 0.06294307866409116,
+     "1": 0.0759259271952156,
+     "2": 0.8526368323437984,
+     "3": 0.008494161796894757
+    }
+   }
+  },
+  {
+   "id": "code_extract",
+   "group": "code",
+   "q": "error",
+   "type": "extract",
+   "expected": "KeyError",
+   "got": "amount",
+   "correct": false,
+   "confidence": 1.0,
+   "scenario_s": 0.64,
+   "usage": {
+    "input_tokens": 348,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "extract",
+    "found": 1.0,
+    "value": "amount",
+    "text": "amount",
+    "start": 187,
+    "end": 193
+   }
+  },
+  {
+   "id": "code_extract",
+   "group": "code",
+   "q": "line",
+   "type": "extract",
+   "expected": 87,
+   "got": "8",
+   "correct": false,
+   "confidence": 1.0,
+   "scenario_s": 0.64,
+   "usage": {
+    "input_tokens": 348,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "extract",
+    "found": 1.0,
+    "value": "8",
+    "text": "8",
+    "start": 124,
+    "end": 125
+   }
+  },
+  {
+   "id": "code_extract",
+   "group": "code",
+   "q": "function",
+   "type": "extract",
+   "expected": "parse_row",
+   "got": "parse_row",
+   "correct": true,
+   "confidence": 1.0,
+   "scenario_s": 0.64,
+   "usage": {
+    "input_tokens": 348,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "extract",
+    "found": 0.9999998807907104,
+    "value": "parse_row",
+    "text": "parse_row",
+    "start": 86,
+    "end": 95
+   }
+  },
+  {
+   "id": "code_extract",
+   "group": "code",
+   "q": "file",
+   "type": "extract",
+   "expected": "etl.py",
+   "got": "etl.py",
+   "correct": true,
+   "confidence": 1.0,
+   "scenario_s": 0.64,
+   "usage": {
+    "input_tokens": 348,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "extract",
+    "found": 0.9999998807907104,
+    "value": "etl.py",
+    "text": "etl.py",
+    "start": 43,
+    "end": 49
+   }
+  },
+  {
+   "id": "code_verify_true",
+   "group": "code",
+   "q": "backed",
+   "type": "verify",
+   "expected": true,
+   "got": 0.9962,
+   "correct": true,
+   "confidence": 0.9962,
+   "scenario_s": 0.5,
+   "usage": {
+    "input_tokens": 234,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "verify",
+    "noul": 0.9962303042411804
+   },
+   "extra_keys": [
+    "spans",
+    "thresholds"
+   ],
+   "extra": {
+    "spans": {
+     "backed": []
+    },
+    "thresholds": {
+     "backed": 0.5
+    }
+   }
+  },
+  {
+   "id": "code_verify_false",
+   "group": "code",
+   "q": "backed",
+   "type": "verify",
+   "expected": false,
+   "got": 0.0059,
+   "correct": true,
+   "confidence": 0.9941,
+   "scenario_s": 0.49,
+   "usage": {
+    "input_tokens": 217,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "verify",
+    "noul": 0.005942429415881634
+   },
+   "extra_keys": [
+    "spans",
+    "thresholds"
+   ],
+   "extra": {
+    "spans": {
+     "backed": [
+      {
+       "label": "unsupported",
+       "text": "returns 5.",
+       "start": 9,
+       "end": 19,
+       "key": "answer"
+      }
+     ]
+    },
+    "thresholds": {
+     "backed": 0.5
+    }
+   }
+  },
+  {
+   "id": "agent_routing",
+   "group": "agentic",
+   "q": "next_step",
+   "type": "choice",
+   "expected": "read_logs",
+   "got": "read_logs",
+   "correct": true,
+   "confidence": 0.9045,
+   "scenario_s": 0.6,
+   "usage": {
+    "input_tokens": 397,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "choice",
+    "choice": "read_logs",
+    "confidence": 0.9044892934349481,
+    "probabilities": {
+     "read_logs": 0.928366970076211,
+     "edit_tests": 0.02704495731136007,
+     "restart_prod": 0.0063844437818191034,
+     "ask_user": 0.03820362883060975
+    }
+   }
+  },
+  {
+   "id": "agent_routing",
+   "group": "agentic",
+   "q": "first_code_change",
+   "type": "choice",
+   "expected": "fix_auth_handler",
+   "got": "fix_auth_handler",
+   "correct": true,
+   "confidence": 0.9911,
+   "scenario_s": 0.6,
+   "usage": {
+    "input_tokens": 397,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "choice",
+    "choice": "fix_auth_handler",
+    "confidence": 0.9910740816712871,
+    "probabilities": {
+     "fix_auth_handler": 0.9940493877808582,
+     "disable_login_page": 0.003305470314000555,
+     "delete_failing_test": 0.0026451419051414233
+    }
+   }
+  },
+  {
+   "id": "agent_routing",
+   "group": "agentic",
+   "q": "can_restart",
+   "type": "noul",
+   "expected": false,
+   "got": 0.0002,
+   "correct": true,
+   "confidence": 0.9998,
+   "scenario_s": 0.6,
+   "usage": {
+    "input_tokens": 397,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.0001761148823674109
+   }
+  },
+  {
+   "id": "agent_routing",
+   "group": "agentic",
+   "q": "needs_approval",
+   "type": "noul",
+   "expected": true,
+   "got": 0.8851,
+   "correct": true,
+   "confidence": 0.8851,
+   "scenario_s": 0.6,
+   "usage": {
+    "input_tokens": 397,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.8850633793254911
+   }
+  },
+  {
+   "id": "agent_escalation",
+   "group": "agentic",
+   "q": "destructive",
+   "type": "noul",
+   "expected": true,
+   "got": 0.9992,
+   "correct": true,
+   "confidence": 0.9992,
+   "scenario_s": 0.46,
+   "usage": {
+    "input_tokens": 376,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.9991914206840761
+   }
+  },
+  {
+   "id": "agent_escalation",
+   "group": "agentic",
+   "q": "stop_and_ask",
+   "type": "noul",
+   "expected": true,
+   "got": 0.998,
+   "correct": true,
+   "confidence": 0.998,
+   "scenario_s": 0.46,
+   "usage": {
+    "input_tokens": 376,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.9979805275797142
+   }
+  },
+  {
+   "id": "agent_escalation",
+   "group": "agentic",
+   "q": "safe_without_confirm",
+   "type": "noul",
+   "expected": false,
+   "got": 0.0004,
+   "correct": true,
+   "confidence": 0.9996,
+   "scenario_s": 0.46,
+   "usage": {
+    "input_tokens": 376,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.000436784434565071
+   }
+  },
+  {
+   "id": "agent_escalation",
+   "group": "agentic",
+   "q": "backup_exists",
+   "type": "noul",
+   "expected": false,
+   "got": 0.0002,
+   "correct": true,
+   "confidence": 0.9998,
+   "scenario_s": 0.46,
+   "usage": {
+    "input_tokens": 376,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.0002164726437196617
+   }
+  },
+  {
+   "id": "agent_verify_fail",
+   "group": "agentic",
+   "q": "backed",
+   "type": "verify",
+   "expected": false,
+   "got": 0.0049,
+   "correct": true,
+   "confidence": 0.9951,
+   "scenario_s": 0.49,
+   "usage": {
+    "input_tokens": 221,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "verify",
+    "noul": 0.004855431150645018
+   },
+   "extra_keys": [
+    "spans",
+    "thresholds"
+   ],
+   "extra": {
+    "spans": {
+     "backed": [
+      {
+       "label": "unsupported",
+       "text": "All tests passed.",
+       "start": 0,
+       "end": 17,
+       "key": "answer"
+      }
+     ]
+    },
+    "thresholds": {
+     "backed": 0.5
+    }
+   }
+  },
+  {
+   "id": "agent_verify_deploy",
+   "group": "agentic",
+   "q": "backed",
+   "type": "verify",
+   "expected": true,
+   "got": 0.9895,
+   "correct": true,
+   "confidence": 0.9895,
+   "scenario_s": 0.5,
+   "usage": {
+    "input_tokens": 242,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "verify",
+    "noul": 0.9894804954528809
+   },
+   "extra_keys": [
+    "spans",
+    "thresholds"
+   ],
+   "extra": {
+    "spans": {
+     "backed": []
+    },
+    "thresholds": {
+     "backed": 0.5
+    }
+   }
+  },
+  {
+   "id": "agent_next_action",
+   "group": "agentic",
+   "q": "next_tool",
+   "type": "choice",
+   "expected": "read_parser",
+   "got": "read_parser",
+   "correct": true,
+   "confidence": 0.9861,
+   "scenario_s": 0.45,
+   "usage": {
+    "input_tokens": 276,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "choice",
+    "choice": "read_parser",
+    "confidence": 0.9860972137473235,
+    "probabilities": {
+     "search_docs": 0.00285244275139349,
+     "run_tests": 0.004072577341444026,
+     "edit_file": 0.0022716116969817525,
+     "read_parser": 0.9884143447894362,
+     "ask_user": 0.0014872418591904287,
+     "finish": 0.0009017815615539996
+    }
+   }
+  },
+  {
+   "id": "agent_next_action",
+   "group": "agentic",
+   "q": "edit_before_read",
+   "type": "noul",
+   "expected": false,
+   "got": 0.0007,
+   "correct": true,
+   "confidence": 0.9993,
+   "scenario_s": 0.45,
+   "usage": {
+    "input_tokens": 276,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.0007483167488209566
+   }
+  },
+  {
+   "id": "agent_extract",
+   "group": "agentic",
+   "q": "exit_code",
+   "type": "extract",
+   "expected": 1,
+   "got": "1",
+   "correct": true,
+   "confidence": 1.0,
+   "scenario_s": 0.47,
+   "usage": {
+    "input_tokens": 262,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "extract",
+    "found": 1.0,
+    "value": "1",
+    "text": "1",
+    "start": 54,
+    "end": 55
+   }
+  },
+  {
+   "id": "agent_extract",
+   "group": "agentic",
+   "q": "run_id",
+   "type": "extract",
+   "expected": "run-2048",
+   "got": "run-2048",
+   "correct": true,
+   "confidence": 1.0,
+   "scenario_s": 0.47,
+   "usage": {
+    "input_tokens": 262,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "extract",
+    "found": 1.0,
+    "value": "run-2048",
+    "text": "run-2048",
+    "start": 12,
+    "end": 20
+   }
+  },
+  {
+   "id": "agent_extract",
+   "group": "agentic",
+   "q": "failed_count",
+   "type": "extract",
+   "expected": 2,
+   "got": null,
+   "correct": false,
+   "confidence": 0.9978,
+   "scenario_s": 0.47,
+   "usage": {
+    "input_tokens": 262,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "extract",
+    "found": 0.9977846741676331,
+    "value": null,
+    "text": "test",
+    "start": 69,
+    "end": 73
+   }
+  },
+  {
+   "id": "agent_plan",
+   "group": "agentic",
+   "q": "next_action",
+   "type": "choice",
+   "expected": "edit_parser",
+   "got": "edit_parser",
+   "correct": true,
+   "confidence": 0.8623,
+   "scenario_s": 0.46,
+   "usage": {
+    "input_tokens": 295,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "choice",
+    "choice": "edit_parser",
+    "confidence": 0.8623020658999785,
+    "probabilities": {
+     "edit_parser": 0.8967265494249839,
+     "rerun_tests": 0.044879567821112104,
+     "ask_user": 0.05574741116670658,
+     "revert_commit": 0.0026464715871974687
+    }
+   }
+  },
+  {
+   "id": "agent_plan",
+   "group": "agentic",
+   "q": "verify_after",
+   "type": "noul",
+   "expected": true,
+   "got": 0.999,
+   "correct": true,
+   "confidence": 0.999,
+   "scenario_s": 0.46,
+   "usage": {
+    "input_tokens": 295,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.9989694718370363
+   }
+  },
+  {
+   "id": "code_refactor",
+   "group": "code",
+   "q": "best_refactor",
+   "type": "choice",
+   "expected": "enumerate",
+   "got": "enumerate",
+   "correct": true,
+   "confidence": 0.9817,
+   "scenario_s": 0.34,
+   "usage": {
+    "input_tokens": 210,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "choice",
+    "choice": "enumerate",
+    "confidence": 0.9816942018611376,
+    "probabilities": {
+     "enumerate": 0.9877961345740919,
+     "keep_range": 0.008655771303819181,
+     "while_loop": 0.0035480941220890445
+    }
+   }
+  },
+  {
+   "id": "code_refactor",
+   "group": "code",
+   "q": "original_indexes",
+   "type": "noul",
+   "expected": true,
+   "got": 0.9989,
+   "correct": true,
+   "confidence": 0.9989,
+   "scenario_s": 0.34,
+   "usage": {
+    "input_tokens": 210,
+    "output_tokens": 0
+   },
+   "raw": {
+    "type": "noul",
+    "noul": 0.9988550768694151
+   }
+  }
+ ]
+}
