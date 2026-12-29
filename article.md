@@ -141,7 +141,7 @@ For agentic work the pattern is encouraging: the model distinguished when to ins
 
 ## The recipe
 
-The complete recipe, data and scripts are in the repository: https://github.com/1313hati/mobius-1-flash-3060. The short version:
+The complete recipe, data and scripts are in the repository: https://github.com/1313hati/qwen4-uncensored-3060/tree/mobius-1-flash-3060. The short version:
 
 ```bash
 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
