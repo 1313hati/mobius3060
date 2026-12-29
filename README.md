@@ -4,7 +4,7 @@ A decision model (not a chat model) on one consumer GPU: fused Triton INT4 matmu
 
 - Model: [`vllm-sr/mobius-1-flash-INT4`](https://huggingface.co/vllm-sr/mobius-1-flash-INT4), Apache 2.0 — 6.4 GiB weights incl. vision, 7.94B language parameters (6.912B stored INT4, group size 32), 32 layers (8 full attention + 24 gated-delta), looped layers 4–16 run twice (44 effective layers), 262,144 native positions, but the request code caps state + longest question at 65,536 tokens.
 - Hardware: Ryzen 7 3800X, 24 GB RAM (3×8 GB), 1× RTX 3060 12 GB (11.63 GiB usable), Linux.
-- Article: [article.md](article.md) · X article: https://x.com/1101hati/article/ (link added at publish; see `x_publish_result.json` once committed)
+- Article: [article.md](article.md) · X article: https://x.com/1101hati/article/2138061189707919364
 
 ## Results at a glance
 
