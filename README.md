@@ -4,7 +4,7 @@ A decision model (not a chat model) on one consumer GPU: fused Triton INT4 matmu
 
 - Model: [`vllm-sr/mobius-1-flash-INT4`](https://huggingface.co/vllm-sr/mobius-1-flash-INT4), Apache 2.0 — 6.4 GiB weights incl. vision, 7.94B language parameters (6.912B stored INT4, group size 32), 32 layers (8 full attention + 24 gated-delta), looped layers 4–16 run twice (44 effective layers), 262,144 native positions, but the request code caps state + longest question at 65,536 tokens.
 - Hardware: Ryzen 7 3800X, 24 GB RAM (3×8 GB), 1× RTX 3060 12 GB (11.63 GiB usable), Linux.
-- Article: [article.md](article.md) · X article: https://x.com/1101hati/article/2138061189707919364
+- Article: [article.md](article.md) · X article: https://x.com/1101hati/article/2138169799851049296
 
 ## Results at a glance
 
@@ -100,11 +100,9 @@ Context curve (text-only core, one state + 5 fact questions, all 5/5 correct):
 | `scripts/load_configs.py` | load/memory configuration table |
 | `scripts/bench_triton_configs.py`, `test_triton_toy.py`, `test_compile.py` | kernel/compile ladder |
 | `data/*.json` | all measured results |
-| `cards/`, `plates/`, `photos/` | MONO FUTURIST + orange accent figures |
+| `cards/`, `plates/`, `photos/` | article figures and plates |
 | `gen_art.py`, `make_blocks.py` | art prompts + X article block builder |
 
 ## Credits & licence
 
 MOBIUS-1 Flash and the INT4 build: vLLM Semantic Router project (`vllm-sr`). Tools: PyTorch, Triton, Transformers. Measurements, optimisations and mistakes are mine — Valentyn Paziuk / @1101hati. MIT licence (see `LICENSE`); model weights keep their own Apache 2.0 licence.
-
-Visual series: MONO FUTURIST + one accent colour per study. This study: orange. Next study: a new colour.

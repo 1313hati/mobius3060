@@ -2,30 +2,20 @@
  "kind": "photo",
  "cover": true,
  "no": "00",
- "topic": "mobius-1 flash \u00b7 int4 on 12 gb",
- "hardware": "RTX 3060 12 GB \u00b7 24 GB RAM",
+ "topic": "mobius-1 flash · int4 on 12 gb",
+ "hardware": "RTX 3060 12 GB · 24 GB RAM",
  "photo": "photos/hero_mobius.jpg",
  "veil": "left",
  "scheme": "dark",
  "accent": "#FF5A1F",
  "title": "It decides, [not chats.]",
- "lede": "MOBIUS-1 Flash on one 12 GB 3060: a 2.84\u00d7 faster fused INT4 kernel, 32K context, and 33 of 36 code + agentic decisions correct.",
- "meta": [
-  [
-   "Model",
-   "MOBIUS-1 Flash 9B \u00b7 INT4"
-  ],
-  [
-   "Weights",
-   "6.4 GiB \u00b7 Apache 2.0"
-  ],
-  [
-   "Decisions",
-   "33/36 \u00b7 91.7%"
-  ],
-  [
-   "Battery speed",
-   "2.84\u00d7 faster"
-  ]
- ]
+ "lede": "MOBIUS-1 Flash on one 12 GB 3060: a 2.84× faster fused INT4 kernel, 32K context, and 33 of 36 code + agentic decisions correct.",
+ "big": [
+  ["1.47", "s", "per 2K decision"],
+  ["797", "tok/s", "context read 8–16K"],
+  ["25.2", "TFLOPS", "fused INT4 GEMM"],
+  ["2.84×", "", "36-question battery"]
+ ],
+ "bigSize": 48,
+ "foot": "6.4 GiB INT4 · 33/36 code + agentic decisions"
 }
