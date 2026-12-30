@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-30T08:06:06+01:00",
+  "started_at": "2026-12-30T10:22:33+01:00",
   "draft_url": "https://x.com/compose/articles/edit/2138169089927282689",
   "title": "It decides, not chats: MOBIUS-1 Flash on a 12 GB 3060, 2.84× faster with 32K context",
   "caption": "MOBIUS-1 Flash on one RTX 3060 12 GB: INT4 6.4 GiB, a fused Triton kernel makes a code + agentic decision battery 2.84× faster, 32K context fits, 33/36 decisions correct. #LocalAI #LLM #OpenSourceAI #Triton #Quantization",
@@ -16,8 +16,8 @@
   "profile_seen": true,
   "profile_screenshot": "/home/hati/.hermes/cache/scratch/mobius_published_profile.png",
   "profile_article_links": [],
-  "article_seen": false,
+  "article_seen": true,
   "article_screenshot": "/home/hati/.hermes/cache/scratch/mobius_published_article.png",
-  "article_text_head": "To view keyboard shortcuts, press question mark View keyboard shortcuts\nIt decides, not chats: MOBIUS-1 Flash on a 12 GB 3060, 2.84× faster with 32K context\nValentyn\n@1101hati\n19s\n12 min read\n\nMost language models write sentences. MOBIUS-1 Flash reads once and answers questions about what it read: p",
-  "completed_at": "2026-12-30T08:06:51+01:00"
+  "article_text_head": "To view keyboard shortcuts, press question mark View keyboard shortcuts\nIt decides, not chats: MOBIUS-1 Flash on a 12 GB 3060, 2.84× faster with 32K context\nValentyn\n@1101hati\n2h\n12 min read\n2\n3\n127\n\nMost language models write sentences. MOBIUS-1 Flash reads once and answers questions about what it ",
+  "completed_at": "2026-12-30T10:23:22+01:00"
 }
