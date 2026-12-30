@@ -157,7 +157,7 @@ Text-only core INT4 is 5.56 GiB. Four text extensions add 0.53 GiB. All six add 
 
 ## The recipe you can copy
 
-The complete recipe, data and scripts are live here: **https://github.com/1313hati/qwen4-uncensored-3060/tree/mobius-1-flash-3060**
+The complete recipe, data and scripts are live here: **https://github.com/1313hati/mobius-1-flash-3060**
 
 ```bash
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
